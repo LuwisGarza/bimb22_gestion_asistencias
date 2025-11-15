@@ -1,0 +1,50 @@
+
+/* corazon latiendo */
+
+.heartbeat {
+    width: 100px;
+    height: 100px;
+    background-color: #ff4757;
+    position: relative;
+    transform: rotate(45deg);
+    animation: heartbeat 2.4s infinite;
+    cursor: pointer;
+}
+
+.heartbeat:before,
+.heartbeat:after {
+    content: '';
+    width: 100px;
+    height: 100px;
+    background-color: #ff4757;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.heartbeat:before {
+    top: -50px;
+    left: 0;
+}
+
+.heartbeat:after {
+    top: 0;
+    left: -50px;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: rotate(45deg) scale(1);
+    }
+    25% {
+        transform: rotate(45deg) scale(1.1);
+    }
+    50% {
+        transform: rotate(45deg) scale(1);
+    }
+    75% {
+        transform: rotate(45deg) scale(1.1);
+    }
+    100% {
+        transform: rotate(45deg) scale(1);
+    }
+}
